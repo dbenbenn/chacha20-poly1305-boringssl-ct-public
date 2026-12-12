@@ -1,0 +1,4 @@
+scripts 92 clean 92
+calls {'CRYPTO_memcmp': 52, 'chacha20': 139, 'ctr32_neon': 4, 'ctr32_nohw': 134, 'gopen_c': 9, 'gopen_x': 45, 'gseal_c': 10, 'gseal_x': 23, 'hchacha': 68, 'kopen': 33, 'kseal': 21, 'memcpy': 387, 'memmove': 244, 'memset': 1321, 'poly_finish': 24, 'poly_init': 24, 'poly_update': 249, 'strcmp': 167, 'strncmp': 4283, 'verdict-False': 25, 'verdict-True': 29}
+stack need {'CRYPTO_memcmp': 0, 'chacha20': 400, 'ctr32_neon': 288, 'ctr32_nohw': 160, 'gopen_c': 1760, 'gopen_x': 1712, 'gseal_c': 1328, 'gseal_x': 1456, 'hchacha': 48, 'kopen': 80, 'kseal': 80, 'memcpy': 0, 'memmove': 0, 'memset': 0, 'poly_finish': 32, 'poly_init': 0, 'poly_update': 96, 'strcmp': 0, 'strncmp': 0}
+failures {}

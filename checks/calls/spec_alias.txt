@@ -1,0 +1,11 @@
+0x1005408 api_seal Om=x1:x3 In=x4:x5 Im=x6:x7 Ia=s0:s1
+0x100578c api_open Om=x1:x3 In=x4:x5 Im=x6:x7 Ia=s0:s1
+0x1005688 api_seal_scatter Om=x1:s0 Ot=x2:x4 In=x5:x6 Im=x7:s0 Ie=s1:s2 Ia=s3:s4
+0x1005d54 api_open_gather Om=x1:x5 In=x2:x3 Im=x4:x5 It=x6:x7 Ia=s0:s1
+0x10054d8 api_sealv Ov=vec:x1:x2:24:0:16 Iv=vec:x1:x2:24:8:16 Ot=x3:x5 In=x6:x7 Iav=vec:s0:s1:16:0:8
+0x1005a84 api_openv Ov=vec:x1:x2:24:0:16 Iv=vec:x1:x2:24:8:16 In=x4:x5 Iav=vec:x6:x7:16:0:8
+0x10058dc api_openv_detached Ov=vec:x1:x2:24:0:16 Iv=vec:x1:x2:24:8:16 In=x3:x4 It=x5:x6 Iav=vec:x7:s0:16:0:8
+0x1003b04 gseal_c Ov=vec:x1:x2:24:0:16 Iv=vec:x1:x2:24:8:16 Ot=x3:x4 In=x6:x7 Iav=vec:s0:s1:16:0:8
+0x1004878 gseal_x Ov=vec:x1:x2:24:0:16 Iv=vec:x1:x2:24:8:16 Ot=x3:x4 In=x6:x7 Iav=vec:s0:s1:16:0:8
+0x1003b34 gopen_c Ov=vec:x1:x2:24:0:16 Iv=vec:x1:x2:24:8:16 In=x3:x4 It=x5:x6 Iav=vec:s0:s1:16:0:8
+0x1004950 gopen_x Ov=vec:x1:x2:24:0:16 Iv=vec:x1:x2:24:8:16 In=x3:x4 It=x5:x6 Iav=vec:s0:s1:16:0:8

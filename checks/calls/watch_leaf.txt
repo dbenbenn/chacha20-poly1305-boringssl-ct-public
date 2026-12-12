@@ -1,0 +1,15 @@
+0x100d670 memcpy
+0x100d904 memmove
+0x100d800 memset
+0x100da2c strcmp
+0x100da54 strncmp
+0x10061ec CRYPTO_memcmp
+0x1004a18 hchacha
+0x1004c0c chacha20
+0x1009360 ctr32_neon
+0x1008fe0 ctr32_nohw
+0x100621c poly_init
+0x100629c poly_update
+0x100658c poly_finish
+0x1006a40 kseal
+0x1007bc0 kopen

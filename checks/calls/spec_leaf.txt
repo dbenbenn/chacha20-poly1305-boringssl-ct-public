@@ -1,0 +1,19 @@
+0x100d670 memcpy d=x0:x2 s=x1:x2
+0x100d904 memmove d=x0:x2 s=x1:x2
+0x100d800 memset d=x0:x2
+0x100da2c strcmp a=x0:64 b=x1:64
+0x100da54 strncmp a=x0:64 b=x1:64
+0x10061ec CRYPTO_memcmp a=x0:x2 b=x1:x2
+0x1004a18 hchacha o=x0:32 k=x1:32 n=x2:16
+0x1004c0c chacha20 o=x0:x2 i=x1:x2 k=x3:32 n=x4:12
+0x1009360 ctr32_neon o=x0:x2 i=x1:x2 k=x3:32 c=x4:16
+0x1008fe0 ctr32_nohw o=x0:x2 i=x1:x2 k=x3:32 c=x4:16
+0x100621c poly_init st=x0:512 k=x1:32
+0x100629c poly_update st=x0:512 i=x1:x2
+0x100658c poly_finish st=x0:512 m=x1:16
+0x1006a40 kseal o=x0:x2 i=x1:x2 a=x3:x4 d=x5:64 e=vec:x5:1:0:48:56
+0x1007bc0 kopen o=x0:x2 i=x1:x2 a=x3:x4 d=x5:48
+0x1003b04 gseal_c ctx=x0:576 iv=vec:x1:x2:24:8:16 ov=vec:x1:x2:24:0:16 t=x3:x4 tl=x5:8 n=x6:x7 ad=vec:s0:s1:16:0:8
+0x1004878 gseal_x ctx=x0:576 iv=vec:x1:x2:24:8:16 ov=vec:x1:x2:24:0:16 t=x3:x4 tl=x5:8 n=x6:x7 ad=vec:s0:s1:16:0:8
+0x1003b34 gopen_c ctx=x0:576 iv=vec:x1:x2:24:8:16 ov=vec:x1:x2:24:0:16 n=x3:x4 t=x5:x6 ad=vec:s0:s1:16:0:8
+0x1004950 gopen_x ctx=x0:576 iv=vec:x1:x2:24:8:16 ov=vec:x1:x2:24:0:16 n=x3:x4 t=x5:x6 ad=vec:s0:s1:16:0:8

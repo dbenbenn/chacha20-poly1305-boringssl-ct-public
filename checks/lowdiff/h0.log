@@ -1,0 +1,75 @@
+#0000 boundaries=866 v8_15:ENTER:chacha20_poly1305_helpers=2 v8_15:RET:chacha20_poly1305_helpers=2
+#0001 boundaries=688 clean
+#0002 boundaries=1258 clean
+#0003 boundaries=4174 v8_15:ENTER:chacha20_poly1305_helpers=14 v8_15:RET:chacha20_poly1305_helpers=14
+#0004 boundaries=3158 v8_15:ENTER:chacha20_poly1305_helpers=8 v8_15:RET:chacha20_poly1305_helpers=8
+#0005 boundaries=266 clean
+#0006 boundaries=240 clean
+#0007 boundaries=1420 v8_15:ENTER:chacha20_poly1305_helpers=7 v8_15:RET:chacha20_poly1305_helpers=7
+#0008 boundaries=1496 v8_15:ENTER:chacha20_poly1305_helpers=8 v8_15:RET:chacha20_poly1305_helpers=8
+#0009 boundaries=2276 v8_15:ENTER:chacha20_poly1305_helpers=9 v8_15:RET:chacha20_poly1305_helpers=9
+#0010 boundaries=2142 v8_15:ENTER:chacha20_poly1305_helpers=10 v8_15:RET:chacha20_poly1305_helpers=10
+#0011 boundaries=1276 v8_15:ENTER:chacha20_poly1305_helpers=5 v8_15:RET:chacha20_poly1305_helpers=5
+#0012 boundaries=1692 v8_15:ENTER:chacha20_poly1305_helpers=16 v8_15:RET:chacha20_poly1305_helpers=16
+#0013 boundaries=182 clean
+#0014 boundaries=932 v8_15:ENTER:chacha20_poly1305_helpers=1 v8_15:RET:chacha20_poly1305_helpers=1
+TOTAL scripts 15
+   flags:CRYPTO_memcmp 21
+   flags:CRYPTO_poly1305_finish 12
+   flags:_ZL13calc_tag_postPA512_hPhmm 12
+   flags:chacha20_poly1305_helpers 98
+   flags:chacha20_poly1305_open 12
+   flags:chacha20_poly1305_seal 10
+   stackAbove:CRYPTO_chacha_20 128
+   stackAbove:CRYPTO_memcmp 46
+   stackAbove:CRYPTO_poly1305_finish 24
+   stackAbove:CRYPTO_poly1305_init 24
+   stackAbove:CRYPTO_poly1305_update 224
+   stackAbove:ChaCha20_ctr32_nohw 128
+   stackAbove:ERR_put_error 20
+   stackAbove:OPENSSL_free 4
+   stackAbove:_ZL13calc_tag_postPA512_hPhmm 24
+   stackAbove:_ZL23chacha20_poly1305_sealvPKhN4bssl4SpanIK15crypto_iovec_stLm18446744073709551615EEENS2_IhLm18446744073709551615EEEPmNS2_IS_Lm18446744073709551615EEENS2_IK14crypto_ivec_stLm18446744073709551615EEEm 24
+   stackAbove:_ZL32chacha20_poly1305_openv_detachedPKhN4bssl4SpanIK15crypto_iovec_stLm18446744073709551615EEENS2_IS_Lm18446744073709551615EEES6_NS2_IK14crypto_ivec_stLm18446744073709551615EEEm 32
+   stackAbove:_ZN12_GLOBAL__N_115poly1305_updateEPNS_17poly1305_state_stEPKhm 192
+   stackAbove:_ZN4bssl16CRYPTO_hchacha20EPhPKhS2_ 28
+   stackAbove:_ZN4bssl17MaybeInplaceArrayI15crypto_iovec_stLm16EE8CopyFromENS_4SpanIKS1_Lm18446744073709551615EEE 2
+   stackAbove:_ZN4bssl23CRYPTO_get_thread_localENS_19thread_local_data_tE 20
+   stackAbove:_ZN4bssl23CRYPTO_set_thread_localENS_19thread_local_data_tEPvPFvS1_E 4
+   stackAbove:_ZN4bssl5iovec18GetAndRemoveSuffixI15crypto_iovec_stPKhTnMT_T0_XadL_ZNS2_2inEEEEENSt3__18optionalINS_4SpanIS3_Lm18446744073709551615EEEEENSA_IhLm18446744073709551615EEENSA_IS5_Lm18446744073709551615EEE 2
+   stackAbove:_ZN4bsslL17thread_local_initEv 4
+   stackAbove:__libc_free 20
+   stackAbove:__libc_malloc_impl 16
+   stackAbove:__libc_realloc 8
+   stackAbove:__malloc_alloc_meta 6
+   stackAbove:__malloc_allzerop 8
+   stackAbove:__mmap 2
+   stackAbove:__pthread_getspecific 24
+   stackAbove:__pthread_key_create 4
+   stackAbove:__pthread_mutex_lock 4
+   stackAbove:__pthread_mutex_unlock 4
+   stackAbove:__pthread_once 24
+   stackAbove:__pthread_once_full 4
+   stackAbove:__pthread_rwlock_timedwrlock 4
+   stackAbove:__pthread_rwlock_trywrlock 4
+   stackAbove:__pthread_rwlock_unlock 4
+   stackAbove:__pthread_rwlock_wrlock 4
+   stackAbove:__syscall_ret 2
+   stackAbove:__unlock 16
+   stackAbove:_pthread_cleanup_pop 4
+   stackAbove:_pthread_cleanup_push 4
+   stackAbove:alloc_slot 6
+   stackAbove:calloc 8
+   stackAbove:chacha20_poly1305_helpers 160
+   stackAbove:chacha20_poly1305_open 28
+   stackAbove:chacha20_poly1305_seal 24
+   stackAbove:default_malloc 8
+   stackAbove:dummy 8
+   stackAbove:free 20
+   stackAbove:memcpy 232
+   stackAbove:memmove 232
+   stackAbove:memset 8
+   stackAbove:pthread_setspecific 4
+   stackAbove:realloc 8
+   v8_15:ENTER:chacha20_poly1305_helpers 80
+   v8_15:RET:chacha20_poly1305_helpers 80

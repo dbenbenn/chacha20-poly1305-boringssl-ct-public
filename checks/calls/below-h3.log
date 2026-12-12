@@ -1,0 +1,6 @@
+scripts 400 returns checked 75184 belowfail 0 runerr 0
+returns {'CRYPTO_memcmp': 463, 'api_open': 139, 'api_open_gather': 161, 'api_openv': 142, 'api_openv_detached': 433, 'api_seal': 143, 'api_seal_scatter': 150, 'api_sealv': 444, 'chacha20': 1759, 'ctr32_neon': 59, 'ctr32_nohw': 1686, 'exit': 400, 'gopen_c': 235, 'gopen_x': 287, 'gseal_c': 215, 'gseal_x': 229, 'hchacha': 481, 'key_create': 353, 'kopen': 265, 'kseal': 267, 'memcpy': 3774, 'memmove': 3061, 'memset': 12827, 'mutex_lock': 353, 'mutex_unlock': 353, 'poly_finish': 298, 'poly_init': 298, 'poly_update': 3114, 'pthread_once': 1481, 'read': 6108, 'setspecific': 353, 'strcmp': 743, 'strncmp': 27254, 'tss_get': 1481, 'write': 5375}
+
+real	5m54,447s
+user	62m22,004s
+sys	0m8,382s

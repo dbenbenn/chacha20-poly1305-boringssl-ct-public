@@ -1,0 +1,11 @@
+0x100ed88 read b=x1:x2
+0x100edbc write b=x1:x2
+0x100b1b8 exit
+0x100e630 pthread_once c=x0:4 kc=16846884:4 k=16846888:4 keys=16849432:1024 nk=16850456:4 tsdp=tp-88:8
+0x100dc5c key_create k=x0:4 keys=16849432:1024 nk=16850456:4 lk=16849376:56 tsdp=tp-88:8
+0x100e918 setspecific tsd=*tp-88:1024 used=tp-150:1
+0x100dc48 tss_get tsd=*tp-88:1024
+0x100dd14 mutex_lock m=x0:40
+0x100e308 mutex_unlock m=x0:40
+0x1001758 @loop
+0x100294c @epi

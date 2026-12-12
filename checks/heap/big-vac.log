@@ -1,0 +1,3 @@
+FAIL big/0002 ['no INIT']
+FAIL big/0003 ['no INIT']
+9/11 OK; calls 157877; max stack need 544; max phys use/budget 0.042; max VA count use/credit 0.044; max VA bytes use/credit 0.006; max R 720008; max single mapping 720896; OSSL calls 157785, max OSSL stack need 576; CTX calls 4347, verdicts 0, max CTX stack need 1920; ERR calls 3, max ERR stack need 464

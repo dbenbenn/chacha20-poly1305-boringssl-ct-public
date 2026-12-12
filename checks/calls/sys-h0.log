@@ -1,0 +1,4 @@
+scripts 200 clean 200
+calls {'EXIT': 200, 'MAIN': 200, 'key_create': 180, 'mutex_lock': 180, 'mutex_unlock': 180, 'once-init': 180, 'pthread_once': 789, 'read': 3203, 'setspecific': 180, 'tss_get': 789, 'write': 2762}
+stack need {'key_create': 96, 'mutex_lock': 0, 'mutex_unlock': 96, 'pthread_once': 192, 'read': 32, 'setspecific': 0, 'tss_get': 0, 'write': 32}
+failures {}

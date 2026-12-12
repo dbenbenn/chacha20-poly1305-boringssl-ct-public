@@ -1,0 +1,3 @@
+scripts 200 clean 200
+calls {'api_open': 56, 'api_open_gather': 82, 'api_open_ok': 26, 'api_openv': 63, 'api_openv_detached': 205, 'api_seal': 86, 'api_seal_scatter': 92, 'api_sealv': 280}
+failures {}

@@ -1,0 +1,2 @@
+scripts 400 returns checked 54209 belowfail+envfail 0 runerr 0
+returns {'ERR_clear_error': 248, 'ERR_get_error': 247, 'ERR_put_error': 633, 'OPENSSL_free': 10560, 'OPENSSL_malloc': 10824, 'calloc': 706, 'ctx_aead': 91, 'ctx_cleanup': 134, 'ctx_free': 67, 'ctx_get_iv': 72, 'ctx_init': 301, 'ctx_init_dir': 300, 'ctx_new': 287, 'ctx_tag_len': 75, 'ctx_zero': 77, 'free': 16094, 'hchacha': 481, 'malloc': 11530, 'realloc': 1482}

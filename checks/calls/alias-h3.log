@@ -1,0 +1,4 @@
+scripts 400 clean 400
+calls {'api_open': 139, 'api_open_gather': 161, 'api_openv': 142, 'api_openv_detached': 433, 'api_seal': 143, 'api_seal_scatter': 150, 'api_sealv': 444, 'gopen_c': 235, 'gopen_x': 287, 'gseal_c': 215, 'gseal_x': 229}
+in place (own input, same start) {'api_open': 37, 'api_open_gather': 37, 'api_openv': 199, 'api_openv_detached': 333, 'api_seal': 38, 'api_seal_scatter': 38, 'api_sealv': 202, 'gopen_c': 197, 'gopen_x': 275, 'gseal_c': 80, 'gseal_x': 122}
+failures {}

@@ -1,0 +1,1052 @@
+{
+ "0x10016c0": {
+  "name": "startAddr",
+  "sym": "_start",
+  "sites": [],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1001704": {
+  "name": "mainAddr",
+  "sym": "main",
+  "sites": [],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1003a7c": {
+  "name": "aeadFnAddr .chacha",
+  "sym": "EVP_aead_chacha20_poly1305",
+  "sites": [
+   16783732,
+   16786064,
+   16786304
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1003a88": {
+  "name": "aeadFnAddr .xchacha",
+  "sym": "EVP_aead_xchacha20_poly1305",
+  "sites": [
+   16783740,
+   16786080,
+   16786304
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1003b04": {
+  "name": "glueSealAddr .chacha",
+  "sym": "_ZL28aead_chacha20_poly1305_sealvPK15evp_aead_ctx_stN4bssl4SpanIK15crypto_iovec_stLm18446744073709551615EEENS3_IhLm18446744073709551615EEEPmNS3_IKhLm18446744073709551615EEENS3_IK14crypto_ivec_stLm18446744073709551615EEE",
+  "sites": [
+   16799328
+  ],
+  "observed": [
+   16799328
+  ],
+  "unexplained": []
+ },
+ "0x1003b34": {
+  "name": "glueOpenAddr .chacha",
+  "sym": "_ZL37aead_chacha20_poly1305_openv_detachedPK15evp_aead_ctx_stN4bssl4SpanIK15crypto_iovec_stLm18446744073709551615EEENS3_IKhLm18446744073709551615EEES8_NS3_IK14crypto_ivec_stLm18446744073709551615EEE",
+  "sites": [
+   16800336,
+   16800944
+  ],
+  "observed": [
+   16800336,
+   16800944
+  ],
+  "unexplained": []
+ },
+ "0x1004878": {
+  "name": "glueSealAddr .xchacha",
+  "sym": "_ZL29aead_xchacha20_poly1305_sealvPK15evp_aead_ctx_stN4bssl4SpanIK15crypto_iovec_stLm18446744073709551615EEENS3_IhLm18446744073709551615EEEPmNS3_IKhLm18446744073709551615EEENS3_IK14crypto_ivec_stLm18446744073709551615EEE",
+  "sites": [
+   16799328
+  ],
+  "observed": [
+   16799328
+  ],
+  "unexplained": []
+ },
+ "0x1004950": {
+  "name": "glueOpenAddr .xchacha",
+  "sym": "_ZL38aead_xchacha20_poly1305_openv_detachedPK15evp_aead_ctx_stN4bssl4SpanIK15crypto_iovec_stLm18446744073709551615EEENS3_IKhLm18446744073709551615EEES8_NS3_IK14crypto_ivec_stLm18446744073709551615EEE",
+  "sites": [
+   16800336,
+   16800944
+  ],
+  "observed": [
+   16800336,
+   16800944
+  ],
+  "unexplained": []
+ },
+ "0x1004a18": {
+  "name": "hchachaAddr",
+  "sym": "_ZN4bssl16CRYPTO_hchacha20EPhPKhS2_",
+  "sites": [
+   16795856,
+   16796064
+  ],
+  "observed": [
+   16795856,
+   16796064
+  ],
+  "unexplained": []
+ },
+ "0x1004c0c": {
+  "name": "chacha20Addr",
+  "sym": "CRYPTO_chacha_20",
+  "sites": [
+   16792824,
+   16792944,
+   16793156,
+   16793284,
+   16793604,
+   16793784,
+   16793888,
+   16794028,
+   16794672,
+   16794860,
+   16794988,
+   16795304,
+   16795484,
+   16795636
+  ],
+  "observed": [
+   16792824,
+   16792944,
+   16793156,
+   16793284,
+   16793604,
+   16793784,
+   16793888,
+   16794028,
+   16794672,
+   16794860,
+   16794988,
+   16795304,
+   16795484,
+   16795636
+  ],
+  "unexplained": []
+ },
+ "0x1004d34": {
+  "name": "errGetAddr",
+  "sym": "ERR_get_error",
+  "sites": [
+   16786968
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1004dd4": {
+  "name": "errClearAddr",
+  "sym": "ERR_clear_error",
+  "sites": [
+   16783624
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1004f38": {
+  "name": "errPutAddr",
+  "sym": "ERR_put_error",
+  "sites": [
+   16792268,
+   16792612,
+   16795708,
+   16795948,
+   16796152,
+   16798244,
+   16798412,
+   16798672,
+   16798804,
+   16799188,
+   16799460,
+   16799708,
+   16799748,
+   16799788,
+   16800140,
+   16800636,
+   16801076,
+   16801732,
+   16801828,
+   16802004,
+   16802184
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1005148": {
+  "name": "aeadQueryAddr 0",
+  "sym": "EVP_AEAD_key_length",
+  "sites": [
+   16786324
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1005150": {
+  "name": "aeadQueryAddr 1",
+  "sym": "EVP_AEAD_nonce_length",
+  "sites": [
+   16786340
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1005158": {
+  "name": "aeadQueryAddr 2",
+  "sym": "EVP_AEAD_max_overhead",
+  "sites": [
+   16786356
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1005160": {
+  "name": "aeadQueryAddr 3",
+  "sym": "EVP_AEAD_max_tag_len",
+  "sites": [
+   16786372
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1005168": {
+  "name": "ctxZeroAddr",
+  "sym": "EVP_AEAD_CTX_zero",
+  "sites": [
+   16785992
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1005174": {
+  "name": "ctxNewAddr",
+  "sym": "EVP_AEAD_CTX_new",
+  "sites": [
+   16784332
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1005248": {
+  "name": "ctxInitAddr",
+  "sym": "EVP_AEAD_CTX_init",
+  "sites": [
+   16784284
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1005304": {
+  "name": "ctxFreeAddr",
+  "sym": "EVP_AEAD_CTX_free",
+  "sites": [
+   16786040
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1005340": {
+  "name": "ctxCleanupAddr",
+  "sym": "EVP_AEAD_CTX_cleanup",
+  "sites": [
+   16786388
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1005370": {
+  "name": "ctxInitDirAddr",
+  "sym": "EVP_AEAD_CTX_init_with_direction",
+  "sites": [
+   16784356
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1005408": {
+  "name": "ctxSealAddr",
+  "sym": "EVP_AEAD_CTX_seal",
+  "sites": [
+   16788816
+  ],
+  "observed": [
+   16788816
+  ],
+  "unexplained": []
+ },
+ "0x10054d8": {
+  "name": "ctxSealvAddr",
+  "sym": "EVP_AEAD_CTX_sealv",
+  "sites": [
+   16790416,
+   16798864,
+   16799532
+  ],
+  "observed": [
+   16790416,
+   16798864,
+   16799532
+  ],
+  "unexplained": []
+ },
+ "0x1005688": {
+  "name": "ctxSealScatterAddr",
+  "sym": "EVP_AEAD_CTX_seal_scatter",
+  "sites": [
+   16787488
+  ],
+  "observed": [
+   16787488
+  ],
+  "unexplained": []
+ },
+ "0x100578c": {
+  "name": "ctxOpenAddr",
+  "sym": "EVP_AEAD_CTX_open",
+  "sites": [
+   16788860
+  ],
+  "observed": [
+   16788860
+  ],
+  "unexplained": []
+ },
+ "0x10058dc": {
+  "name": "ctxOpenvDetachedAddr",
+  "sym": "EVP_AEAD_CTX_openv_detached",
+  "sites": [
+   16790520,
+   16799896,
+   16801200
+  ],
+  "observed": [
+   16790520,
+   16799896,
+   16801200
+  ],
+  "unexplained": []
+ },
+ "0x1005a84": {
+  "name": "ctxOpenvAddr",
+  "sym": "EVP_AEAD_CTX_openv",
+  "sites": [
+   16790484,
+   16799832
+  ],
+  "observed": [
+   16790484
+  ],
+  "unexplained": []
+ },
+ "0x1005d54": {
+  "name": "ctxOpenGatherAddr",
+  "sym": "EVP_AEAD_CTX_open_gather",
+  "sites": [
+   16786796
+  ],
+  "observed": [
+   16786796
+  ],
+  "unexplained": []
+ },
+ "0x1005f88": {
+  "name": "ctxAeadAddr",
+  "sym": "EVP_AEAD_CTX_aead",
+  "sites": [
+   16786052
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1005f90": {
+  "name": "ctxGetIvAddr",
+  "sym": "EVP_AEAD_CTX_get_iv",
+  "sites": [
+   16786120
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1005fd0": {
+  "name": "ctxTagLenAddr",
+  "sym": "EVP_AEAD_CTX_tag_len",
+  "sites": [
+   16787748
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1006120": {
+  "name": "osslMallocAddr",
+  "sym": "OPENSSL_malloc",
+  "sites": [
+   16786440,
+   16786508,
+   16786584,
+   16786656,
+   16786728,
+   16787108,
+   16787176,
+   16787248,
+   16787312,
+   16787412,
+   16788504,
+   16788572,
+   16788664,
+   16788748,
+   16789852,
+   16789928,
+   16789996,
+   16790080,
+   16790148,
+   16790236,
+   16790280,
+   16790356,
+   16791636,
+   16791740,
+   16798112,
+   16802020
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1006198": {
+  "name": "osslFreeAddr",
+  "sym": "OPENSSL_free",
+  "sites": [
+   16784372,
+   16784384,
+   16786040,
+   16786396,
+   16786928,
+   16786936,
+   16786944,
+   16786952,
+   16787656,
+   16787672,
+   16787680,
+   16787688,
+   16787696,
+   16787704,
+   16788996,
+   16789004,
+   16789012,
+   16789020,
+   16790824,
+   16790848,
+   16790872,
+   16790896,
+   16790912,
+   16790920,
+   16790928,
+   16798256,
+   16801096,
+   16801360,
+   16801948
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x10061ec": {
+  "name": "cryptoMemcmpAddr",
+  "sym": "CRYPTO_memcmp",
+  "sites": [
+   16795676
+  ],
+  "observed": [
+   16795676
+  ],
+  "unexplained": []
+ },
+ "0x100621c": {
+  "name": "polyInitAddr",
+  "sym": "CRYPTO_poly1305_init",
+  "sites": [
+   16792956,
+   16794684
+  ],
+  "observed": [
+   16792956,
+   16794684
+  ],
+  "unexplained": []
+ },
+ "0x100629c": {
+  "name": "polyUpdateAddr",
+  "sym": "CRYPTO_poly1305_update",
+  "sites": [
+   16792980,
+   16793032,
+   16793172,
+   16793300,
+   16793620,
+   16793904,
+   16794044,
+   16794196,
+   16794216,
+   16794236,
+   16794708,
+   16794760,
+   16794836,
+   16794964,
+   16795280,
+   16795456,
+   16795612
+  ],
+  "observed": [
+   16792980,
+   16793032,
+   16793172,
+   16793300,
+   16793620,
+   16793904,
+   16794044,
+   16794196,
+   16794216,
+   16794236,
+   16794708,
+   16794760,
+   16794836,
+   16794964,
+   16795280,
+   16795456,
+   16795612
+  ],
+  "unexplained": []
+ },
+ "0x100658c": {
+  "name": "polyFinishAddr",
+  "sym": "CRYPTO_poly1305_finish",
+  "sites": [
+   16794248
+  ],
+  "observed": [
+   16794248
+  ],
+  "unexplained": []
+ },
+ "0x1006724": {
+  "name": "tlInitAddr",
+  "sym": "_ZN4bsslL17thread_local_initEv",
+  "sites": [],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1006834": {
+  "name": "tlDestructorAddr",
+  "sym": "_ZN4bsslL23thread_local_destructorEPv",
+  "sites": [],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x1006a40": {
+  "name": "kernelSealAddr",
+  "sym": "chacha20_poly1305_seal",
+  "sites": [
+   16793836
+  ],
+  "observed": [
+   16793836
+  ],
+  "unexplained": []
+ },
+ "0x1007bc0": {
+  "name": "kernelOpenAddr",
+  "sym": "chacha20_poly1305_open",
+  "sites": [
+   16794616
+  ],
+  "observed": [
+   16794616
+  ],
+  "unexplained": []
+ },
+ "0x1008fe0": {
+  "name": "ctr32NohwAddr",
+  "sym": "ChaCha20_ctr32_nohw",
+  "sites": [
+   16796852,
+   16796892
+  ],
+  "observed": [
+   16796852
+  ],
+  "unexplained": []
+ },
+ "0x1009360": {
+  "name": "ctr32NeonAddr",
+  "sym": "ChaCha20_ctr32_neon",
+  "sites": [
+   16796860,
+   16796952
+  ],
+  "observed": [
+   16796860
+  ],
+  "unexplained": []
+ },
+ "0x100b1b8": {
+  "name": "exitAddr",
+  "sym": "exit",
+  "sites": [
+   16787828,
+   16787836,
+   16788980,
+   16789036,
+   16790052,
+   16790252,
+   16791692,
+   16791720,
+   16791760,
+   16792188,
+   16821680
+  ],
+  "observed": [
+   16821680
+  ],
+  "unexplained": []
+ },
+ "0x100b238": {
+  "name": "callocAddr",
+  "sym": "calloc",
+  "sites": [
+   16797084,
+   16797460,
+   16797680,
+   16803824
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x100b318": {
+  "name": "freeAddr",
+  "sym": "free",
+  "sites": [
+   16784372,
+   16784384,
+   16786040,
+   16786396,
+   16786928,
+   16786936,
+   16786944,
+   16786952,
+   16787656,
+   16787672,
+   16787680,
+   16787688,
+   16787696,
+   16787704,
+   16788996,
+   16789004,
+   16789012,
+   16789020,
+   16789804,
+   16789820,
+   16790824,
+   16790848,
+   16790872,
+   16790896,
+   16790912,
+   16790920,
+   16790928,
+   16790936,
+   16790944,
+   16792136,
+   16792180,
+   16797056,
+   16797176,
+   16797192,
+   16797208,
+   16797224,
+   16797240,
+   16797256,
+   16797272,
+   16797288,
+   16797304,
+   16797320,
+   16797336,
+   16797352,
+   16797368,
+   16797384,
+   16797400,
+   16797416,
+   16797432,
+   16797624,
+   16797748,
+   16797764,
+   16797780,
+   16797796,
+   16797812,
+   16797828,
+   16797844,
+   16797860,
+   16797876,
+   16797892,
+   16797908,
+   16797924,
+   16797940,
+   16797956,
+   16797972,
+   16797988,
+   16798004,
+   16798256,
+   16801096,
+   16801360,
+   16801948,
+   16803856
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x100b31c": {
+  "name": "mallocAddr",
+  "sym": "default_malloc",
+  "sites": [
+   16802144,
+   16822876
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x100cd20": {
+  "name": "reallocAddr",
+  "sym": "realloc",
+  "sites": [
+   16784148,
+   16792040
+  ],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x100d670": {
+  "name": "memcpyAddr",
+  "sym": "memcpy",
+  "sites": [
+   16792740,
+   16793700,
+   16793952,
+   16794100,
+   16794508,
+   16794588,
+   16795384,
+   16795536,
+   16801576,
+   16801624,
+   16822028,
+   16825296,
+   16830376
+  ],
+  "observed": [
+   16792740,
+   16793700,
+   16793952,
+   16794100,
+   16794508,
+   16794588,
+   16795384,
+   16795536,
+   16801576,
+   16801624,
+   16825296,
+   16830376
+  ],
+  "unexplained": []
+ },
+ "0x100d800": {
+  "name": "memsetAddr",
+  "sym": "memset",
+  "sites": [
+   16785992,
+   16797084,
+   16797460,
+   16797680,
+   16798132,
+   16798908,
+   16799232,
+   16799256,
+   16799576,
+   16799596,
+   16799932,
+   16800184,
+   16800684,
+   16801224,
+   16802268,
+   16803120,
+   16803824,
+   16821128,
+   16822932
+  ],
+  "observed": [
+   16785992,
+   16797084,
+   16797460,
+   16797680,
+   16798132,
+   16798908,
+   16799232,
+   16799256,
+   16799576,
+   16799596,
+   16799932,
+   16800184,
+   16800684,
+   16801224,
+   16802268,
+   16803824,
+   16821128
+  ],
+  "unexplained": []
+ },
+ "0x100d904": {
+  "name": "memmoveAddr",
+  "sym": "memmove",
+  "sites": [
+   16792740,
+   16793700,
+   16793952,
+   16794100,
+   16794508,
+   16794588,
+   16795384,
+   16795536,
+   16801576,
+   16801624
+  ],
+  "observed": [
+   16792740,
+   16793700,
+   16793952,
+   16794100,
+   16794508,
+   16794588,
+   16795384,
+   16795536,
+   16801576,
+   16801624
+  ],
+  "unexplained": []
+ },
+ "0x100da2c": {
+  "name": "strcmpAddr",
+  "sym": "strcmp",
+  "sites": [
+   16783596,
+   16783616,
+   16837868,
+   16837976
+  ],
+  "observed": [
+   16783596,
+   16783616
+  ],
+  "unexplained": []
+ },
+ "0x100da54": {
+  "name": "strncmpAddr",
+  "sym": "strncmp",
+  "sites": [
+   16783212,
+   16783236,
+   16783260,
+   16783284,
+   16783308,
+   16783332,
+   16783356,
+   16783380,
+   16783404,
+   16783428,
+   16783452,
+   16783476,
+   16783500,
+   16783524,
+   16783548,
+   16783576
+  ],
+  "observed": [
+   16783212,
+   16783236,
+   16783260,
+   16783284,
+   16783308,
+   16783332,
+   16783356,
+   16783380,
+   16783404,
+   16783428,
+   16783452,
+   16783476,
+   16783500,
+   16783524,
+   16783548,
+   16783576
+  ],
+  "unexplained": []
+ },
+ "0x100dc48": {
+  "name": "getSpecificAddr",
+  "sym": "__pthread_getspecific",
+  "sites": [
+   16803588,
+   16803752
+  ],
+  "observed": [
+   16803588,
+   16803752
+  ],
+  "unexplained": []
+ },
+ "0x100dc58": {
+  "name": "nodtorAddr",
+  "sym": "nodtor",
+  "sites": [],
+  "observed": [],
+  "unexplained": []
+ },
+ "0x100dc5c": {
+  "name": "keyCreateAddr",
+  "sym": "__pthread_key_create",
+  "sites": [
+   16803648
+  ],
+  "observed": [
+   16803648
+  ],
+  "unexplained": []
+ },
+ "0x100dd14": {
+  "name": "mutexLockAddr",
+  "sym": "__pthread_mutex_lock",
+  "sites": [
+   16803772,
+   16803932
+  ],
+  "observed": [
+   16803772
+  ],
+  "unexplained": []
+ },
+ "0x100e308": {
+  "name": "mutexUnlockAddr",
+  "sym": "__pthread_mutex_unlock",
+  "sites": [
+   16803800,
+   16803988
+  ],
+  "observed": [
+   16803800
+  ],
+  "unexplained": []
+ },
+ "0x100e630": {
+  "name": "pthreadOnceAddr",
+  "sym": "__pthread_once",
+  "sites": [
+   16803560,
+   16803724
+  ],
+  "observed": [
+   16803560,
+   16803724
+  ],
+  "unexplained": []
+ },
+ "0x100e918": {
+  "name": "setSpecificAddr",
+  "sym": "pthread_setspecific",
+  "sites": [
+   16803844
+  ],
+  "observed": [
+   16803844
+  ],
+  "unexplained": []
+ },
+ "0x100ed88": {
+  "name": "readAddr",
+  "sym": "read",
+  "sites": [
+   16786476,
+   16786544,
+   16786620,
+   16786688,
+   16787144,
+   16787212,
+   16787280,
+   16787348,
+   16788540,
+   16788608,
+   16788700,
+   16789888,
+   16790028,
+   16790180,
+   16790316,
+   16791668
+  ],
+  "observed": [
+   16786476,
+   16786544,
+   16786620,
+   16786688,
+   16787144,
+   16787212,
+   16787280,
+   16787348,
+   16788540,
+   16788608,
+   16788700,
+   16789888,
+   16790028,
+   16790180,
+   16790316,
+   16791668
+  ],
+  "unexplained": []
+ },
+ "0x100edbc": {
+  "name": "writeAddr",
+  "sym": "write",
+  "sites": [
+   16786172,
+   16786840,
+   16786892,
+   16787000,
+   16787056,
+   16787532,
+   16787580,
+   16787628,
+   16788904,
+   16788956,
+   16790564,
+   16790636,
+   16790764,
+   16790980,
+   16791284,
+   16791368
+  ],
+  "observed": [
+   16786840,
+   16786892,
+   16787000,
+   16787056,
+   16787532,
+   16787580,
+   16787628,
+   16788904,
+   16788956,
+   16790564,
+   16790636,
+   16790764,
+   16790980,
+   16791284,
+   16791368
+  ],
+  "unexplained": []
+ }
+}

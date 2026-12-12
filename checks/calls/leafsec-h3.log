@@ -1,0 +1,3 @@
+scripts 100 clean 100
+calls {'CRYPTO_memcmp': 109, 'chacha20': 426, 'ctr32_neon': 18, 'ctr32_nohw': 406, 'hchacha': 121, 'kopen': 61, 'kseal': 59, 'memcpy': 939, 'memmove': 759, 'memset': 3115, 'poly_finish': 69, 'poly_init': 69, 'poly_update': 734, 'strcmp': 199, 'strncmp': 7077}
+failures {}

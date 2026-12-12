@@ -1,0 +1,4 @@
+scripts 92 clean 92
+calls {'EXIT': 92, 'MAIN': 92, 'POINT': 541, 'key_create': 72, 'mutex_lock': 72, 'mutex_unlock': 72, 'once-init': 72, 'pthread_once': 242, 'read': 758, 'setspecific': 72, 'tss_get': 242, 'write': 521}
+stack need {'key_create': 96, 'mutex_lock': 0, 'mutex_unlock': 96, 'pthread_once': 192, 'read': 32, 'setspecific': 0, 'tss_get': 0, 'write': 32}
+failures {}

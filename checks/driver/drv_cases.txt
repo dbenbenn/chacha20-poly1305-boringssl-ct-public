@@ -1,0 +1,92 @@
+checks/driver/stops/0000a.in	new:x:32:12 clear open:0:24:13:63:51 free:0 init:x:33:16 new:x:32:16 sealv:0:24:0:63,1,63:16,100,1,100,63,0,100,1,0,64,7,64,64,100,65,16,16,63,65,0,7,65,100,0 init:c:32:0 err initd:c:32:64:o free:0
+checks/driver/stops/0001a.in	new:x:32:12 clear open:0:24:13:63:51z free:0 init:x:33:16 new:x:32:16 sealv:0:24:0:63,1,63:16,100,1,100,63,0,100,1,0,64,7,64,64,100,65,16,16,63,65,0,7,65,100,0 init:c:32:0 err initd:c:32:64:o free:0
+checks/driver/stops/0002a.in	new:x:32:12 clear open:0:24:13:63:51 free:0 init:x:33:16 new:x:32:16 sealv:0:24:0:63,1,63:16,100,1,100,63,0,100,1,0,64,7,64,64,100,65,16,16,63,65,0,7,65,100,0 init:c:32:0 err initd:c:32:64:o free:99
+checks/driver/stops/0003a.in	init:c:32:0
+checks/driver/stops/0004a.in	init:c:32:0z
+checks/driver/stops/0005a.in	init:c:32:0 taglen:0:18446744073709551615:0 open:0:0:1:31:15 free:0 new:x:32:0 err seal:0:24:100:65:81
+checks/driver/stops/0006a.in	init:c:32:0 taglen:0:18446744073709551615:0 open:0:0:1:31:15 free:0 new:x:32:0 err seal:0:24:100:65:81z
+checks/driver/stops/0007a.in	init:c:32:0 taglen:99:18446744073709551615:0 open:0:0:1:31:15 free:0 new:x:32:0 err seal:0:24:100:65:81
+checks/driver/stops/0008a.in	init:x:32:0 taglen:0:0:18446744073709551599 gather:0:24:100:191:321 open:0:24:1:16:0 aead:0 init:x:32:1
+checks/driver/stops/0009a.in	init:x:32:0 taglen:0:0:18446744073709551599 gather:0:24:100:191:321 open:0:24:1:16:0 aead:0z init:x:32:1
+checks/driver/stops/0010a.in	init:x:32:0 taglen:99:0:18446744073709551599 gather:0:24:100:191:321 open:0:24:1:16:0 aead:0 init:x:32:1
+checks/driver/stops/0011a.in	clear clear query:c init:x:32:0 openvd:0:24:16:64:1,100,0,63,16,65,100,7,65,65,16,7,7,4096,64,64,100,100,16,100,65,100,16,16:p scatter:0:24:0:64:200:217 aead:0 clear openv:0:24:100,0,65:64,0,0,4096,1,64,65,65,63,64,7,16,0,4096,100,7,16,20000 zero:0 free:0 query:x
+checks/driver/stops/0012a.in	clear clear query:c init:x:32:0z openvd:0:24:16:64:1,100,0,63,16,65,100,7,65,65,16,7,7,4096,64,64,100,100,16,100,65,100,16,16:p scatter:0:24:0:64:200:217 aead:0 clear openv:0:24:100,0,65:64,0,0,4096,1,64,65,65,63,64,7,16,0,4096,100,7,16,20000 zero:0 free:0 query:x
+checks/driver/stops/0013a.in	clear clear query:c init:x:32:0 openvd:99:24:16:64:1,100,0,63,16,65,100,7,65,65,16,7,7,4096,64,64,100,100,16,100,65,100,16,16:p scatter:0:24:0:64:200:217 aead:0 clear openv:0:24:100,0,65:64,0,0,4096,1,64,65,65,63,64,7,16,0,4096,100,7,16,20000 zero:0 free:0 query:x
+checks/driver/stops/0014a.in	clear err clear query:x initd:c:32:8:s free:0 new:c:32:15
+checks/driver/stops/0015a.in	clear err clear query:xz initd:c:32:8:s free:0 new:c:32:15
+checks/driver/stops/0016a.in	clear err clear query:x initd:c:32:8:s free:99 new:c:32:15
+checks/driver/stops/0017a.in	err new:c:31:16 clear initd:c:32:0:s
+checks/driver/stops/0018a.in	err new:c:31:16z clear initd:c:32:0:s
+checks/driver/stops/0019a.in	init:x:32:16 gather:0:24:13:0:16 seal:0:24:0:191:207 gather:0:24:0:20000:16:p err open:0:24:64:193:161 seal:0:24:1:63:79 open:0:24:1:17:0 sealv:0:24:16:16:1,65,16,1,16,0,100,100,64,100,7,16,1,100,63,65,65,7,7,100 err
+checks/driver/stops/0020a.in	init:x:32:16 gather:0:24:13:0:16 seal:0:24:0:191:207 gather:0:24:0:20000:16:p err open:0:24:64:193:161 seal:0:24:1:63:79 open:0:24:1:17:0 sealv:0:24:16:16:1,65,16,1,16,0,100,100,64,100,7,16,1,100,63,65,65,7,7,100z err
+checks/driver/stops/0021a.in	init:x:32:16 gather:0:24:13:0:16 seal:0:24:0:191:207 gather:0:24:0:20000:16:p err open:99:24:64:193:161 seal:0:24:1:63:79 open:0:24:1:17:0 sealv:0:24:16:16:1,65,16,1,16,0,100,100,64,100,7,16,1,100,63,65,65,7,7,100 err
+checks/driver/stops/0022a.in	initd:c:32:0:o getiv:0 openv:0:12:16:16 err err clear free:0 initd:c:32:0:s
+checks/driver/stops/0023a.in	initd:c:32:0:o getiv:0z openv:0:12:16:16 err err clear free:0 initd:c:32:0:s
+checks/driver/stops/0024a.in	initd:c:32:0:o getiv:99 openv:0:12:16:16 err err clear free:0 initd:c:32:0:s
+checks/driver/stops/0025a.in	init:x:16:16 new:x:32:0 openv:0:24:64:100,16,7,63,16,64,100,64,7,64,64,1,4096,65,16,63,64,65 open:0:24:64:31:15 open:0:24:13:20000:19968:p init:x:32:0 open:1:24:13:65:48 open:1:24:0:31:15 getiv:1 free:0 err clear gather:1:24:100:193:0 openv:1:24:16:- open:1:24:13:193:193 new:c:33:16
+checks/driver/stops/0026a.in	init:x:16:16 new:x:32:0z openv:0:24:64:100,16,7,63,16,64,100,64,7,64,64,1,4096,65,16,63,64,65 open:0:24:64:31:15 open:0:24:13:20000:19968:p init:x:32:0 open:1:24:13:65:48 open:1:24:0:31:15 getiv:1 free:0 err clear gather:1:24:100:193:0 openv:1:24:16:- open:1:24:13:193:193 new:c:33:16
+checks/driver/stops/0027a.in	init:x:16:16 new:x:32:0 openv:0:24:64:100,16,7,63,16,64,100,64,7,64,64,1,4096,65,16,63,64,65 open:0:24:64:31:15 open:0:24:13:20000:19968:p init:x:32:0 open:1:24:13:65:48 open:1:24:0:31:15 getiv:1 free:0 err clear gather:1:24:100:193:0 openv:1:24:16:- open:99:24:13:193:193 new:c:33:16
+checks/driver/stops/0028a.in	clear new:x:32:12 free:0 new:x:16:8
+checks/driver/stops/0029a.in	clear new:x:32:12 free:0 new:x:16:8z
+checks/driver/stops/0030a.in	clear new:x:32:12 free:99 new:x:16:8
+checks/driver/stops/0031a.in	err init:c:32:12 sealv:0:12:0:16,100,7,65,7:63,7,63,1,16
+checks/driver/stops/0032a.in	errz init:c:32:12 sealv:0:12:0:16,100,7,65,7:63,7,63,1,16
+checks/driver/stops/0033a.in	err init:c:32:12 sealv:99:12:0:16,100,7,65,7:63,7,63,1,16
+checks/driver/stops/0034a.in	query:c clear clear new:x:32:16 scatter:0:24:13:4097:1:17:p
+checks/driver/stops/0035a.in	query:c clear clear new:x:32:16z scatter:0:24:13:4097:1:17:p
+checks/driver/stops/0036a.in	query:c clear clear new:x:32:16 scatter:99:24:13:4097:1:17:p
+checks/driver/stops/0037a.in	initd:c:32:0:s gather:0:12:0:65:16 open:0:12:1:16:0 zero:0
+checks/driver/stops/0038a.in	initd:c:32:0:sz gather:0:12:0:65:16 open:0:12:1:16:0 zero:0
+checks/driver/stops/0039a.in	initd:c:32:0:s gather:0:12:0:65:16 open:0:12:1:16:0 zero:99
+checks/driver/stops/0040a.in	clear query:x init:x:32:15 zero:0 aead:0 err clear err query:x free:0
+checks/driver/stops/0041a.in	clear query:x init:x:32:15 zero:0 aead:0 err clear err query:xz free:0
+checks/driver/stops/0042a.in	clear query:x init:x:32:15 zero:0 aead:0 err clear err query:x free:99
+checks/driver/stops/0043a.in	clear initd:c:32:8:s init:x:32:12 openvd:0:12:8:64,16,63:-:p open:1:24:1:31:7 seal:1:24:100:300:312 free:1
+checks/driver/stops/0044a.in	clearz initd:c:32:8:s init:x:32:12 openvd:0:12:8:64,16,63:-:p open:1:24:1:31:7 seal:1:24:100:300:312 free:1
+checks/driver/stops/0045a.in	clear initd:c:32:8:s init:x:32:12 openvd:0:12:8:64,16,63:-:p open:99:24:1:31:7 seal:1:24:100:300:312 free:1
+checks/driver/stops/0046a.in	err init:c:32:1 aead:0 getiv:0 scatter:0:12:100:1:15:15 open:0:12:1:17:16 openvd:0:12:1:-:-:p err openvd:0:12:1:100,100,0,7,64:16,64,70001,63,7,0,7,64,64,63,100,16,0,1,0,65,63,64,100,1 scatter:0:12:13:8192:0:1:p sealv:0:12:1:1,7:65,100,100,1:p
+checks/driver/stops/0047a.in	err init:c:32:1z aead:0 getiv:0 scatter:0:12:100:1:15:15 open:0:12:1:17:16 openvd:0:12:1:-:-:p err openvd:0:12:1:100,100,0,7,64:16,64,70001,63,7,0,7,64,64,63,100,16,0,1,0,65,63,64,100,1 scatter:0:12:13:8192:0:1:p sealv:0:12:1:1,7:65,100,100,1:p
+checks/driver/stops/0048a.in	err init:c:32:1 aead:0 getiv:99 scatter:0:12:100:1:15:15 open:0:12:1:17:16 openvd:0:12:1:-:-:p err openvd:0:12:1:100,100,0,7,64:16,64,70001,63,7,0,7,64,64,63,100,16,0,1,0,65,63,64,100,1 scatter:0:12:13:8192:0:1:p sealv:0:12:1:1,7:65,100,100,1:p
+checks/driver/stops/0049a.in	query:c query:c clear initd:c:32:12:o free:0 query:x clear
+checks/driver/stops/0050a.in	query:cz query:c clear initd:c:32:12:o free:0 query:x clear
+checks/driver/stops/0051a.in	query:c query:c clear initd:c:32:12:o free:99 query:x clear
+checks/driver/stops/0052a.in	init:c:32:17 init:x:32:1 new:x:32:15 seal:1:24:64:16:16 sealv:1:24:15:1,63,65,100,16:1,64 init:c:32:12 init:c:32:1
+checks/driver/stops/0053a.in	init:c:32:17 init:x:32:1 new:x:32:15 seal:1:24:64:16:16 sealv:1:24:15:1,63,65,100,16:1,64 init:c:32:12z init:c:32:1
+checks/driver/stops/0054a.in	init:c:32:17 init:x:32:1 new:x:32:15 seal:1:24:64:16:16 sealv:99:24:15:1,63,65,100,16:1,64 init:c:32:12 init:c:32:1
+checks/driver/stops/0055a.in	err initd:x:32:8:s seal:0:24:4096:70001:70009 sealv:0:24:0:-:7,7,64,64 open:0:24:100:130:123:p query:x open:0:24:13:16:8 taglen:0:18446744073709551615:18446744073709551599 query:x aead:0 zero:0 query:c query:c free:0 query:c
+checks/driver/stops/0056a.in	err initd:x:32:8:s seal:0:24:4096:70001:70009 sealv:0:24:0:-:7,7,64,64 open:0:24:100:130:123:p query:x open:0:24:13:16:8 taglen:0:18446744073709551615:18446744073709551599z query:x aead:0 zero:0 query:c query:c free:0 query:c
+checks/driver/stops/0057a.in	err initd:x:32:8:s seal:0:24:4096:70001:70009 sealv:0:24:0:-:7,7,64,64 open:0:24:100:130:123:p query:x open:0:24:13:16:8 taglen:0:18446744073709551615:18446744073709551599 query:x aead:0 zero:0 query:c query:c free:99 query:c
+checks/driver/stops/0058a.in	clear init:x:32:12 sealv:0:24:12:-:100,1,64,100,0,100,1,63,64,7,100,0,1,64,1,65,1,65
+checks/driver/stops/0059a.in	clear init:x:32:12z sealv:0:24:12:-:100,1,64,100,0,100,1,63,64,7,100,0,1,64,1,65,1,65
+checks/driver/stops/0060a.in	clear init:x:32:12 sealv:99:24:12:-:100,1,64,100,0,100,1,63,64,7,100,0,1,64,1,65,1,65
+checks/driver/stops/0061a.in	initd:c:32:0:s clear sealv:0:12:16:100:- scatter:0:12:1:63:15:31 open:0:12:1:64:48:p sealv:0:12:16:64,64,7,1:16,7,1 init:c:32:16 getiv:0 zero:1 init:x:32:1 free:2 query:c openvd:0:0:16:0,1,63,65,100:63,1,0,63,65,16,100,0,0,0,64,16,63,1,0,7,1 err sealv:0:12:16:7,1,1,0,65:16 openvd:0:12:16:100:16,63,63 free:0 init:c:32:1 sealv:0:12:64:64,0,64,64,1:100 seal:0:12:100:15:32:p
+checks/driver/stops/0062a.in	initd:c:32:0:s clear sealv:0:12:16:100:- scatter:0:12:1:63:15:31 open:0:12:1:64:48:p sealv:0:12:16:64,64,7,1:16,7,1 init:c:32:16 getiv:0z zero:1 init:x:32:1 free:2 query:c openvd:0:0:16:0,1,63,65,100:63,1,0,63,65,16,100,0,0,0,64,16,63,1,0,7,1 err sealv:0:12:16:7,1,1,0,65:16 openvd:0:12:16:100:16,63,63 free:0 init:c:32:1 sealv:0:12:64:64,0,64,64,1:100 seal:0:12:100:15:32:p
+checks/driver/stops/0063a.in	initd:c:32:0:s clear sealv:0:12:16:100:- scatter:99:12:1:63:15:31 open:0:12:1:64:48:p sealv:0:12:16:64,64,7,1:16,7,1 init:c:32:16 getiv:0 zero:1 init:x:32:1 free:2 query:c openvd:0:0:16:0,1,63,65,100:63,1,0,63,65,16,100,0,0,0,64,16,63,1,0,7,1 err sealv:0:12:16:7,1,1,0,65:16 openvd:0:12:16:100:16,63,63 free:0 init:c:32:1 sealv:0:12:64:64,0,64,64,1:100 seal:0:12:100:15:32:p
+checks/driver/stops/0064a.in	err init:x:32:12 openv:0:24:7:16,63 open:0:24:64:63:67 scatter:0:24:1:16:65:78 openvd:0:24:12:100,7:64 init:c:32:64 gather:0:24:8192:191:12
+checks/driver/stops/0065a.in	err init:x:32:12 openv:0:24:7:16,63 open:0:24:64:63:67 scatter:0:24:1:16:65:78 openvd:0:24:12:100,7:64 init:c:32:64 gather:0:24:8192:191:12z
+checks/driver/stops/0066a.in	err init:x:32:12 openv:0:24:7:16,63 open:0:24:64:63:67 scatter:99:24:1:16:65:78 openvd:0:24:12:100,7:64 init:c:32:64 gather:0:24:8192:191:12
+checks/driver/stops/0067a.in	err initd:c:32:8:s free:0 query:c err new:x:32:8 openvd:0:24:8:0,63,7:1,1,0,65,0,16,7,64,7,65,1,65,65,16,0,64,65,1,64,0,7,100,64,64:p aead:0
+checks/driver/stops/0068a.in	err initd:c:32:8:s free:0 query:c err new:x:32:8 openvd:0:24:8:0,63,7:1,1,0,65,0,16,7,64,7,65,1,65,65,16,0,64,65,1,64,0,7,100,64,64:p aead:0z
+checks/driver/stops/0069a.in	err initd:c:32:8:s free:0 query:c err new:x:32:8 openvd:99:24:8:0,63,7:1,1,0,65,0,16,7,64,7,65,1,65,65,16,0,64,65,1,64,0,7,100,64,64:p aead:0
+checks/driver/stops/0070a.in	init:x:16:8
+checks/driver/stops/0071a.in	init:x:16:8z
+checks/driver/stops/0072a.in	init:x:32:12 openv:0:24:16,63:- taglen:0:5:18446744073709551615 initd:x:32:8:o gather:1:24:64:31:8 zero:1 gather:0:24:0:4096:12 openv:0:24:64,16:1,63,0 openv:0:24:16:0,64,65,100,100 init:x:32:8 initd:x:32:0:s err scatter:3:24:1:300:1:17 openv:0:24:1,1,64,65:20000,16,20000,1,0 scatter:3:24:13:31:1:17 scatter:0:24:13:31:0:13
+checks/driver/stops/0073a.in	init:x:32:12 openv:0:24:16,63:- taglen:0:5:18446744073709551615 initd:x:32:8:o gather:1:24:64:31:8 zero:1 gather:0:24:0:4096:12 openv:0:24:64,16:1,63,0 openv:0:24:16:0,64,65,100,100 init:x:32:8 initd:x:32:0:s err scatter:3:24:1:300:1:17 openv:0:24:1,1,64,65:20000,16,20000,1,0z scatter:3:24:13:31:1:17 scatter:0:24:13:31:0:13
+checks/driver/stops/0074a.in	init:x:32:12 openv:0:24:16,63:- taglen:0:5:18446744073709551615 initd:x:32:8:o gather:99:24:64:31:8 zero:1 gather:0:24:0:4096:12 openv:0:24:64,16:1,63,0 openv:0:24:16:0,64,65,100,100 init:x:32:8 initd:x:32:0:s err scatter:3:24:1:300:1:17 openv:0:24:1,1,64,65:20000,16,20000,1,0 scatter:3:24:13:31:1:17 scatter:0:24:13:31:0:13
+checks/driver/stops/0075a.in	query:x new:c:33:0 query:c
+checks/driver/stops/0076a.in	query:xz new:c:33:0 query:c
+checks/driver/stops/0077a.in	query:x init:x:32:16 new:c:32:0 seal:0:24:0:31:47:p open:0:24:64:192:176 open:0:24:64:17:1 openvd:0:24:16:63,100,16,16:63,7,65,65,1,1,7,100,1,0,65,64,63,16,64,16,16,100,7,0,63,65,7,7
+checks/driver/stops/0078a.in	query:x init:x:32:16 new:c:32:0 seal:0:24:0:31:47:pz open:0:24:64:192:176 open:0:24:64:17:1 openvd:0:24:16:63,100,16,16:63,7,65,65,1,1,7,100,1,0,65,64,63,16,64,16,16,100,7,0,63,65,7,7
+checks/driver/stops/0079a.in	query:x init:x:32:16 new:c:32:0 seal:99:24:0:31:47:p open:0:24:64:192:176 open:0:24:64:17:1 openvd:0:24:16:63,100,16,16:63,7,65,65,1,1,7,100,1,0,65,64,63,16,64,16,16,100,7,0,63,65,7,7
+checks/driver/stops/0080a.in	clear clear init:x:32:12 openv:0:24:1,16,4097,0,0:64 clear seal:0:24:13:193:205 getiv:0 err free:0 initd:c:0:0:o query:x init:x:32:15
+checks/driver/stops/0081a.in	clear clear init:x:32:12 openv:0:24:1,16,4097,0,0:64 clear seal:0:24:13:193:205 getiv:0 err free:0z initd:c:0:0:o query:x init:x:32:15
+checks/driver/stops/0082a.in	clear clear init:x:32:12 openv:0:24:1,16,4097,0,0:64 clear seal:0:24:13:193:205 getiv:99 err free:0 initd:c:0:0:o query:x init:x:32:15
+checks/driver/stops/0083a.in	clear init:c:33:64 new:x:32:0 openv:0:24:64,16:- clear openvd:0:24:16:16:100,64,65 openv:0:24:-:63,100,64,65,63,100,7,7,100,63,0,20000,63,0,1,64,100,7
+checks/driver/stops/0084a.in	clear init:c:33:64 new:x:32:0 openv:0:24:64,16:- clear openvd:0:24:16:16:100,64,65z openv:0:24:-:63,100,64,65,63,100,7,7,100,63,0,20000,63,0,1,64,100,7
+checks/driver/stops/0085a.in	clear init:c:33:64 new:x:32:0 openv:0:24:64,16:- clear openvd:99:24:16:16:100,64,65 openv:0:24:-:63,100,64,65,63,100,7,7,100,63,0,20000,63,0,1,64,100,7
+checks/driver/stops/0086a.in	new:c:32:0 free:0 query:x err err err initd:c:32:0:o seal:0:12:1:65:81 scatter:0:12:100:31:200:216
+checks/driver/stops/0087a.in	new:c:32:0 free:0 query:x err err err initd:c:32:0:o seal:0:12:1:65:81z scatter:0:12:100:31:200:216
+checks/driver/stops/0088a.in	new:c:32:0 free:0 query:x err err err initd:c:32:0:o seal:0:12:1:65:81 scatter:99:12:100:31:200:216
+checks/driver/stops/0089a.in	err init:x:32:16 init:x:32:12 clear sealv:1:24:64:63,0:0,7,0,100 gather:0:24:0:31:16 openvd:1:24:12:0,16,16,100,64:7,65,0,16,65:p gather:0:24:0:191:16 taglen:1:0:18446744073709551615
+checks/driver/stops/0090a.in	err init:x:32:16 init:x:32:12 clear sealv:1:24:64:63,0:0,7,0,100 gather:0:24:0:31:16 openvd:1:24:12:0,16,16,100,64:7,65,0,16,65:p gather:0:24:0:191:16z taglen:1:0:18446744073709551615
+checks/driver/stops/0091a.in	err init:x:32:16 init:x:32:12 clear sealv:99:24:64:63,0:0,7,0,100 gather:0:24:0:31:16 openvd:1:24:12:0,16,16,100,64:7,65,0,16,65:p gather:0:24:0:191:16 taglen:1:0:18446744073709551615

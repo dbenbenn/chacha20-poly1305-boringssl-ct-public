@@ -1,0 +1,36 @@
+name = "ctpilot"
+version = "0.1.0"
+defaultTargets = ["ctrun"]
+
+[[require]]
+name = "arm64"
+git = "https://github.com/google-deepmind/code-verification"
+rev = "72cffaefbd014bdc9dea1765251eb851cf02914a"
+subDir = "arm64-semantics/Arm64"
+
+[[lean_lib]]
+name = "CtPilot"
+
+[[lean_exe]]
+name = "ctrun"
+root = "CtPilot.Main"
+
+[[lean_exe]]
+name = "lowdiff"
+root = "CtPilot.LowDiff"
+
+[[lean_exe]]
+name = "heapprobe"
+root = "CtPilot.HeapProbe"
+
+[[lean_exe]]
+name = "callprobe"
+root = "CtPilot.CallProbe"
+
+[[lean_exe]]
+name = "leafrun"
+root = "CtPilot.LeafRun"
+
+[[lean_exe]]
+name = "havocprobe"
+root = "CtPilot.HavocProbe"

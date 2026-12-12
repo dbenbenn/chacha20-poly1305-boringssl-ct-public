@@ -1,0 +1,1 @@
+11/11 OK; calls 157893; max stack need 544; max phys use/budget 0.300; max VA count use/credit 0.044; max VA bytes use/credit 0.296; max R 67108872; max single mapping 67112960; OSSL calls 157799, max OSSL stack need 576; CTX calls 4353, verdicts 0, max CTX stack need 1920; ERR calls 3, max ERR stack need 464
