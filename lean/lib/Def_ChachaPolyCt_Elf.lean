@@ -5,7 +5,7 @@ import Definitions.Def_Arm64v080_Process_Types
 
 `scriptElf` is the static AArch64 Linux executable (`ET_EXEC`) of the script driver, byte for
 byte: 58,184 bytes, sha256 `300445679ef844add127ddbe3ae8cc5d44cb9e9031f188c0ef8d4d4afb963030`.
-It is built by `driver/build.sh` of the mission repository from `driver/script.c`, BoringSSL at
+It is built by `driver/build.sh` of the mission's public repository from `driver/script.c`, BoringSSL at
 commit 18d1ab4f (`libcrypto.a`, compiled with `rust-obj2lean print-cflags`) and musl 1.2.5
 (`crt1.o`, `crti.o`, `libc.a`, `crtn.o` of Rust 1.98.1's `aarch64-unknown-linux-musl`
 self-contained sysroot), linked by zig 0.16's `ld.lld` with `--gc-sections`, then stripped of its

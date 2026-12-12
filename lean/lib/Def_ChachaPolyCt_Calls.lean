@@ -156,7 +156,7 @@ takes only the return addresses the executable's callers use: the address after 
 that calls the function, a `bl` to it, a `b` to it from another function (a tail call, which
 returns to that function's callers), or a `blr` through the AEAD method table. The table lists
 them per function entry; it is computed from the disassembly of `scriptElf`
-(`tools/return_sites.py` in the mission repository), and the `blr` sites were confirmed on runs of
+(`tools/return_sites.py` in the mission's public repository), and the `blr` sites were confirmed on runs of
 the driver. -/
 
 -- RETURN-SITES BEGIN (tools/return_sites.py)
