@@ -31,6 +31,11 @@ cite. Proofs are not here; they are submitted on prove2.me.
   and Python drivers with their logs. Each contract was run on the semantics before it was
   stated. Comments name the internal prover runs (`q7xx`) and drafting sessions in which a check
   was written. These are provenance labels only.
+- `source/script.nm.txt` and `source/script.disasm.txt` are the symbol table of `script-full.elf`
+  and the disassembly of `script.elf`. The addresses in the bundles come from them.
+- `checks/havoc/` is the randomized-start battery. At call entries it randomizes everything the
+  call's own precondition leaves free, then checks that the call still returns safely. Its
+  `README.md` lists what is varied per function family.
 - `pilot/` is a Lean project on upstream `arm64-semantics` at commit `72cffaef`. Its executables
   (`ctrun`, `callprobe`, `heapprobe`, `lowdiff`, `leafrun`, `havocprobe`) run the ELF on the
   semantics and record what the checks compare.

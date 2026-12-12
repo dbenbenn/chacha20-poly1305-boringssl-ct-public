@@ -1,0 +1,61 @@
+scripts 400 entries 36769 perturbed copies 438238 failing copies 0 reference failures 0 run errors 0
+
+## per function: entries / perturbed copies / failing copies
+@loop                    1604   18818      0
+CRYPTO_memcmp             432    5184      0
+ERR_clear_error           247    2964      0
+ERR_get_error             243    2916      0
+ERR_put_error             576    6912      0
+OPENSSL_free             2013   24156      0
+OPENSSL_malloc           2071   24852      0
+api_open                  138    1546      0
+api_open_gather           160    1860      0
+api_openv                 139    1488      0
+api_openv_detached        412    4654      0
+api_seal                  142    1634      0
+api_seal_scatter          148    1736      0
+api_sealv                 411    4652      0
+calloc                    706    8472      0
+chacha20                  788    9336      0
+ctr32_neon                 58     356      0
+ctr32_nohw                771    9252      0
+ctx_aead                   91    1092      0
+ctx_cleanup               133    1596      0
+ctx_free                   67     804      0
+ctx_get_iv                 71     852      0
+ctx_init                  299    3588      0
+ctx_init_dir              295    3540      0
+ctx_new                   284    3408      0
+ctx_tag_len                75     900      0
+ctx_zero                   77     924      0
+exit                      400    4800      0
+free                     2406   28872      0
+gopen_c                   222    2494      0
+gopen_x                   264    2878      0
+gseal_c                   204    2268      0
+gseal_x                   214    2458      0
+hchacha                   400    4800      0
+key_create                353    4236      0
+kopen                     262    2974      0
+kseal                     255    2970      0
+malloc                   2190   26280      0
+memcpy                   1333   15996      0
+memmove                  1062   12744      0
+memset                   1887   22644      0
+mutex_lock                353    4236      0
+mutex_unlock              353    4236      0
+poly_finish               288    3456      0
+poly_init                 288    3456      0
+poly_update               960   11460      0
+pthread_once             1134   13608      0
+read                     1729   20748      0
+realloc                   985   11820      0
+setspecific               353    4236      0
+strcmp                    621    7452      0
+strncmp                  2846   34152      0
+tss_get                  1134   13608      0
+write                    1822   21864      0
+
+## failing copies by function and failure (scripts)
+
+## culprits (minimal perturbations that still fail)

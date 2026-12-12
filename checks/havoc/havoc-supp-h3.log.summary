@@ -1,0 +1,10 @@
+scripts 400 entries 3075 perturbed copies 36780 failing copies 0 reference failures 0 run errors 0
+
+## per function: entries / perturbed copies / failing copies
+chacha20                  788    9336      0
+exit                      400    4800      0
+memset                   1887   22644      0
+
+## failing copies by function and failure (scripts)
+
+## culprits (minimal perturbations that still fail)
