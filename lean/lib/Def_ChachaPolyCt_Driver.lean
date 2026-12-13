@@ -16,7 +16,8 @@ error-queue and context representations: from a loop-head state where the driver
 (argument strings, the slot table, the heap's live blocks and the error queue) and the only secrets
 are the contexts' objects, the stack below `sp` and the caller-saved registers, the token runs to its
 stop with constant-time equivalent traces, and the next loop-head state is again of that form.
-Milestone M17 states it for every representation meeting the families' contracts:
+Milestone M17 (statement `drvOk_of_families`) states it for every representation meeting the families'
+contracts:
 `∀ k, KernelOk k → ∀ HInv EInv CInv, HeapOk _ HInv → ErrOk _ HInv EInv → OsslOk _ HInv →
 CtxOk _ HInv EInv CInv → DrvOk _ HInv EInv CInv` with `_ = kernelProgram k`.
 
@@ -416,15 +417,5 @@ def DrvOk (prog : Program)
     (TokPre HInv EInv CInv env) (fun p => drvSec p false)
     (fun _ p' _ s => drvSecOut p' s)
     (TokPost HInv EInv CInv env)
-
-/-- **M17.** Under every deterministic kernel, for all representations meeting the allocator,
-error-queue, `OPENSSL_malloc` and AEAD-context contracts, each token of the driver's loop is
-constant time. -/
-def M17 : Prop :=
-  ∀ k, KernelOk k →
-    ∀ HInv EInv CInv,
-      HeapOk (kernelProgram k) HInv → ErrOk (kernelProgram k) HInv EInv →
-      OsslOk (kernelProgram k) HInv → CtxOk (kernelProgram k) HInv EInv CInv →
-      DrvOk (kernelProgram k) HInv EInv CInv
 
 end ChachaPolyCt
